@@ -1,3 +1,3 @@
 ## Welcome to the study-snap wiki!
 
-### Go check out our [print planning]() or [wireframes]()!
+### Go check out our [print planning]() or [wireframes](https://github.com/cjsauer/study-snap/wiki/Mockup-Design)!
