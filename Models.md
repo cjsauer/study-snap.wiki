@@ -7,7 +7,7 @@
 * id : Int
 * cards : Array
 
-### Flashcards
+### Flashcard
 * question : String
 * answer : Int
 * responses : Object { id : Int, text : String }
