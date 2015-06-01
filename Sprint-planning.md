@@ -7,14 +7,16 @@
 ### Sprint 2
 * Decide on a directory structure
 * Model the data
+* Create a course
 * Search for a course
-* REST api call alpha (collaborate on the client/server interface)
+* Display a course
 * Design and create the top nav/search bar template
+* Routing
 
 ### Spring 3
 * Facebook login
 * Creating flashcards
-* Design and create the set template
+* Design and create the course view template
 * Design the flashcard template
 
 ### Sprint 4
