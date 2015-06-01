@@ -14,9 +14,10 @@
 * Routing
 
 ### Spring 3
+* New "G+" template
 * Facebook login
 * Creating flashcards
-* Design and create the course view template
+* Design the deck template
 * Design the flashcard template
 
 ### Sprint 4
