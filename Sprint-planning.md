@@ -16,6 +16,7 @@
 ### Spring 3
 * New "G+" template
 * Facebook login
+* Basic authorization and permissions
 * Creating flashcards
 * Design the deck template
 * Design the flashcard template
