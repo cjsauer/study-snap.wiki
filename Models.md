@@ -2,7 +2,7 @@
 * university : String
 * title : String
 * creator : Int (id of user)
-* admins : Int[] (ids of users)
+* admins : Int\[\] (ids of users)
 * deck : Int (id of deck)
 
 ### Deck
