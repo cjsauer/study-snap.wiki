@@ -19,14 +19,20 @@ We discussed developing a standalone mobile app, although our preference and dev
 ##### Users should be able to
 * Log in with Facebook
 * Create a course
-* Create a set of flashcards by university and course
-* Make flashcards
+* Make flashcards within a course
+* Edit their own flashcards
 * Review/study flashcards
+* Track improvement (if time allows)
 * Challenge a friend to a duel
+
+##### Course admins should be able to
+* Edit course properties/details of their course
+* Edit all flashcards within their course
 
 ### Non-Functional
 
-##### Users should be able to
-* Track improvement
-* Edit course properties/details
-* Flashcard templates
+##### The app must
+* Load quickly (within 10 seconds) on a reasonable internet connection
+* Be responsive. Changes to a course/flashcard/etc should be seen without a page refresh
+* Persist state. Courses, flashcards, etc must remain in a database.
+* Provide a comfortable, responsive experience on a mobile device (iPhone, Android, iPad, etc)
