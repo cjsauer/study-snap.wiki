@@ -36,3 +36,4 @@ We discussed developing a standalone mobile app, although our preference and dev
 * Be responsive. Changes to a course/flashcard/etc should be seen without a page refresh
 * Persist state. Courses, flashcards, etc must remain in a database.
 * Provide a comfortable, responsive experience on a mobile device (iPhone, Android, iPad, etc)
+* Be testable automatically through integration and acceptance tests. 
