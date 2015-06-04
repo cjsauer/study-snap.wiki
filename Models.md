@@ -1,17 +1,16 @@
 ### Course
 * university : String
 * title : String
-* creator : Int (id of user)
-* admins : Int\[\] (ids of users)
-* deck : Int (id of deck)
+* creator : String (id of user)
+* admins : String\[ \] (ids of users)
+* deck : String (id of deck)
 
 ### Deck
-* id : Int
-* cards : Array
+* flashcards : String \[ \] (ids of flashcards)
 
 ### Flashcard
 * question : String
-* answer : Int
+* correct_response : Int
 * responses : Object { id : Int, text : String }
-* creator : Int (id of user)
+* creator : String (id of user)
 * rating : Int
