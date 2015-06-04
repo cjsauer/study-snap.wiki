@@ -17,6 +17,7 @@
 * New "G+" template
 * Facebook login
 * Basic authorization and permissions
+* Set up an automated testing harness
 * Creating flashcards
 * Design the deck template
 * Design the flashcard template
