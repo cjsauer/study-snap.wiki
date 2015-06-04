@@ -16,14 +16,19 @@ We discussed developing a standalone mobile app, although our preference and dev
 
 ### Functional
 
-##### Users should be able to
+##### Guests should be able to
 * Log in with Facebook
+* Search for courses
+* View courses and flashcards
+
+##### Users should be able to
+* Log out
 * Create a course
 * Make flashcards within a course
 * Edit their own flashcards
-* Review/study flashcards
+* Practice answering flashcards
 * Track improvement (if time allows)
-* Challenge a friend to a duel
+* Challenge a friend to a study duel
 
 ##### Course admins should be able to
 * Edit course properties/details of their course
