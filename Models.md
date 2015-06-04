@@ -11,6 +11,6 @@
 ### Flashcard
 * question : String
 * correct_response : Int
-* responses : Object { id : Int, text : String }
+* responses : Object { id : Int, text : String } \[ \]
 * creator : String (id of user)
 * rating : Int
