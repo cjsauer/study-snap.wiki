@@ -17,11 +17,15 @@
 * Facebook login
 * Basic authorization and permissions
 * Set up an automated testing harness
-* Creating flashcards
 * Design the deck template (grid view)
-* Design the flashcard template
 
 ### Sprint 4
+* Design the flashcard template
+* Creating flashcards
+* Make the course view dynamic, meaning it pulls from the database
+* Refactor the code into atomic packages
+
+### Sprint 5
 * Ability to challenge friends
 
 ***
