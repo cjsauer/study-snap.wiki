@@ -14,12 +14,11 @@
 * Routing
 
 ### Spring 3
-* New "G+" template
 * Facebook login
 * Basic authorization and permissions
 * Set up an automated testing harness
 * Creating flashcards
-* Design the deck template
+* Design the deck template (grid view)
 * Design the flashcard template
 
 ### Sprint 4
