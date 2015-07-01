@@ -21,6 +21,7 @@ Meteor is built on the Node javascript framework which is how it achieves great 
 As hinted to above, Meteor transmits *data on the wire*. The server does *not* send HTML to the client; it sends *data* and let's the client render it however it likes. The data sent by the server is what makes up the components of the system, which are described below.
 
 /------------------------------------------------------------------
+
 |
 |
 |
@@ -28,6 +29,7 @@ As hinted to above, Meteor transmits *data on the wire*. The server does *not* s
 |
 |
 |
+
 /------------------------------------------------------------------
 
 #### Templates
@@ -155,6 +157,7 @@ These components are specific to the functional requirements regarding the creat
 (TODO: Describe the challenge feature here)
 
 /------------------------------------------------------------------
+
 |
 |
 |
@@ -163,6 +166,7 @@ These components are specific to the functional requirements regarding the creat
 |
 |
 |
+
 /------------------------------------------------------------------
 
 ### Sequence Diagrams
@@ -171,4 +175,4 @@ These components are specific to the functional requirements regarding the creat
 
 ### UI Mockups
 
-Our UI mockups are created and hosted by (Mocking Bird)[https://gomockingbird.com/mockingbird/#ay6dj7f/mBiAW].
+Our UI mockups are created and hosted by [Mocking Bird](https://gomockingbird.com/mockingbird/#ay6dj7f/mBiAW).
