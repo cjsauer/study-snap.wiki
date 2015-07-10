@@ -1,8 +1,7 @@
 # Sprint Retrospective
 ## What went well..
-- As a user, I was able to successfully navigate to a barebones meteor app
+- As a user, I am able to successfully navigate to a barebones meteor app
 - The development process was a great success. We were able to get the skeleton up and running with little to no effort.
--
 
 ## What did not go well..
 - At first, we struggled to move around each others changes.
