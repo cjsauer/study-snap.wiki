@@ -10,10 +10,10 @@
 * Create a course
 * Search for a course
 * Display a course
-* Design and create the top nav/search bar template
+* Design and create the top nav/  search bar template
 * Routing
 
-### Spring 3
+### Sprint 3
 * Facebook login
 * Basic authorization and permissions
 * Set up an automated testing harness
@@ -29,4 +29,3 @@
 * Ability to challenge friends
 
 ***
-
