@@ -110,8 +110,6 @@ We've placed the burden of creating study material onto the community of users, 
 
 Because we've chosen to use the Meteor framework, we are not taking a classical "object oriented" approach to development. Instead, we will break down each feature into its respective Meteor components described above. 
 
-(TODO: This is where we should list every template, publication, collection, etc)
-
 #### Application
 
 Some of our components are not specific to any one feature, but are app-wide. They are included here.
