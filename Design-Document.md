@@ -34,20 +34,18 @@ As hinted to above, Meteor transmits *data on the wire*. The server does *not* s
 
 #### Templates
 
-*Views that update automatically when data changes*
-*Uses the Blaze Templating engine*
+*Views that update automatically when data changes. Uses the Blaze Templating engine.*
 
 #### Collections
 
-*Store persistent data. The Mongodb database.*
+*Stores persistent data using MongoDB. Data saved into a collection is immediately pushed to all clients.*
 
 #### Publications/Subscriptions
 
-*Sync data between the server and client.*
+*Sync data between the server and client. Browsers running the app are equipped with a "mini-mongo" instance, which is basically a cache of all data that the client is subscribed to on the server.*
 
 #### Accounts
-*Authenticate and identify users*
-*Facebook login*
+*Authenticate and identify users using Facebook login.*
 
 #### Packages
 
@@ -84,7 +82,11 @@ After expiring all other options, we decided that rolling our own flashcard solu
 One of our goals as a non-functional requirement for Study Snap was to have it be automatically testable. Unfortunately, the testing scene for the Meteor framework is still very young and under development; a side-effect of using a cutting edge framework. We found current solutions to be buggy and unwieldy. Upon weighing the cost of improving current solutions (they are open source), we decided it was *well* outside the scope of this summer. Furthermore, Study Snap is a prototype to be
 used in a private testing environment, *not* to be put into public production. With this in mind, we proceeded to nix this requirement. 
 
-(TODO: Write up more issues)
+#### Empty courses
+
+In building Study Snap, we quickly realized that if there aren't enough flashcards in a course, challenging your friends would become rather dull as you'd probably see the same questions over and over. To work, a Study Snap course requires a plethora of flashcards, otherwise there will be nothing to study!
+
+We've placed the burden of creating study material onto the community of users, meaning the students need to create it. We are unsure whether students will be motivated enough to do this on their own. In the future, we may award points for creating flashcards. Given the competetive nature of the app, this may motivate users to keep things fresh and continue creating material throughout a semester.
 
 ## Design Details
 
