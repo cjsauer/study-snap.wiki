@@ -75,6 +75,22 @@ Quizlet does have a public API to access its components externally. In fact, it'
 
 After expiring all other options, we decided that rolling our own flashcard solution would afford both maximum flexibility as well as fit our exact requirements. Upon estimating cost, we found it to be a simple enough undertaking to be completed on schedule. 
 
+#### Authentication and User Discovery
+
+*A user should be able to log in
+
+*A user should be able to find other students to challenge
+
+In considering authentication, we had a few options:
+
++ Username and password
++ Facebook login
++ Google login
+
+We opted into Facebook login for multiple reasons. First, Meteor makes Facebook login incredibly simple, and we had it setup within 10 minutes. This was a huge productivity boost. Second, Facebook is an application that the majority of students are likely to have. We want to lower the barrier of entry to literally clicking a button and being logged in. No passwords, no fuss. This is in part why we do not opt for option 1. Lastly, Facebook comes with an amazing API for finding friends that also use Study Snap. This has not been implemented in the prototype, but we want to keep the option viable for future development. 
+
+Google login arguably does all these things, and is just as easy to set up in Meteor. In truth, we could allow for Google login alongside Facebook rather simply, but being a prototype, we decided to stick with just one login method for the time being. If users end up needing more login options, we can quickly deliver. 
+
 ### Non-Functional Issues
 
 ####  Automated Testing Problems
