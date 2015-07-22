@@ -180,6 +180,8 @@ These components are specific to the functional requirements regarding the creat
 
 [Join course diagram](https://docs.google.com/drawings/d/1jjfevDIqieSyOOqEm2zPOO-070ctSOYBTKKkmhJNQe8/edit?usp=sharing). Note that the 'leave course' feature is exactly the same as this diagram, just with the word 'join' replaced with 'leave'.
 
+(TODO: Add the challenge sequence diagram here)
+
 ### UI Mockups
 
 Our UI mockups are created and hosted by [Mocking Bird](https://gomockingbird.com/mockingbird/#ay6dj7f/mBiAW).
