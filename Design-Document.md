@@ -170,7 +170,15 @@ These components are specific to the functional requirements regarding the creat
 
 ### Sequence Diagrams
 
-(TODO: Sketch these diagrams up)
+[Course creation diagram](https://docs.google.com/drawings/d/1ztZlCwLH_A9nnhcEOXP19r2s4ArdFPRMk6OpvvFMB8Y/edit?usp=sharing)
+
+[Course search diagram](https://docs.google.com/drawings/d/1k_i8jHaTSYXVjxk7SFlaYSXJMhxTjbftpiRr8LJ0sms/edit?usp=sharing)
+
+[Flashcard creation diagram](https://docs.google.com/drawings/d/11m2xqB4CcWbAO7UjOChCRwkk3qO0Bkk_Ib4CpOQy_nc/edit?usp=sharing). You can see here an example of optimistic UI provided by Meteor.
+
+[Flashcard viewing/studying diagram](https://docs.google.com/drawings/d/1N7hJfGbIxRqx2OnHYOnZinVjrHseHy7wjaVvVueqvuI/edit?usp=sharing).
+
+[Join course diagram](https://docs.google.com/drawings/d/1jjfevDIqieSyOOqEm2zPOO-070ctSOYBTKKkmhJNQe8/edit?usp=sharing). Note that the 'leave course' feature is exactly the same as this diagram, just with the word 'join' replaced with 'leave'.
 
 ### UI Mockups
 
