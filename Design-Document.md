@@ -20,7 +20,7 @@ Meteor is built on the Node javascript framework which is how it achieves great 
 
 As hinted to above, Meteor transmits *data on the wire*. The server does *not* send HTML to the client; it sends *data* and let's the client render it however it likes. The data sent by the server is what makes up the components of the system, which are described below.
 
-| (TODO: Create a diagram of the structure of a Meteor application)
+> (TODO: Create a diagram of the structure of a Meteor application)
 
 #### Templates
 
@@ -160,9 +160,9 @@ These components are specific to the functional requirements regarding the creat
 
 #### Challenges
 
-| (TODO: Describe the challenge feature here)
+> (TODO: Describe the challenge feature here)
 
-| (TODO: Create a diagram of the structure of *our specific* Meteor application in the same format as the one above)
+> (TODO: Create a diagram of the structure of *our specific* Meteor application in the same format as the one above)
 
 ### Sequence Diagrams
 
@@ -176,7 +176,7 @@ These components are specific to the functional requirements regarding the creat
 
 [Join course diagram](https://docs.google.com/drawings/d/1jjfevDIqieSyOOqEm2zPOO-070ctSOYBTKKkmhJNQe8/edit?usp=sharing). Note that the 'leave course' feature is exactly the same as this diagram, just with the word 'join' replaced with 'leave'.
 
-| (TODO: Add the challenge sequence diagram here)
+> (TODO: Add the challenge sequence diagram here)
 
 ### UI Mockups
 
